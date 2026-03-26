@@ -1,0 +1,19 @@
+* NGSPICE file created from and.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt and
+M1000 Out a_18_27# Vdd Vdd pfet w=6u l=2u
++  ad=32p pd=24u as=28p ps=22u
+M1001 a_18_27# a_13_21# Vdd Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1002 a_18_27# a_33_14# a_18_7# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1003 a_18_7# a_13_21# Gnd Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+M1004 a_18_27# a_33_14# Vdd Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1005 Out a_18_27# Gnd Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+.ends
+

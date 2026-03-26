@@ -1,0 +1,116 @@
+timestamp 1636295556
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+node "sum" 472 4985 -96 -133 ndc 19 18 52 44 0 0 0 0 0 0 0 0 172 118 31 26 0 0
+node "a_n96_n126#" 160 0 -96 -126 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n98_n108#" 829 17028 -98 -108 p 19 18 52 44 72 70 0 0 0 0 0 0 310 210 0 0 0 0
+node "a_n74_n68#" 160 0 -74 -68 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n123_n75#" 830 20271 -123 -75 ndc 19 18 52 44 72 70 0 0 0 0 0 0 385 260 0 0 0 0
+node "a_n123_n68#" 160 0 -123 -68 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n125_n50#" 1238 33774 -125 -50 p 19 18 52 44 144 140 0 0 0 0 0 0 548 368 0 0 0 0
+node "a_n97_n6#" 160 0 -97 -6 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A2" 765 27006 -99 12 p 0 0 0 0 144 140 0 0 0 0 0 0 326 222 0 0 0 0
+node "a_n96_41#" 160 0 -96 41 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n98_59#" 829 17028 -98 59 p 19 18 52 44 72 70 0 0 0 0 0 0 310 210 0 0 0 0
+node "a_n74_99#" 160 0 -74 99 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n123_92#" 830 20271 -123 92 ndc 19 18 52 44 72 70 0 0 0 0 0 0 385 260 0 0 0 0
+node "a_n123_99#" 160 0 -123 99 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "B" 1648 71844 -125 -70 p 38 36 78 66 144 140 0 0 0 0 0 0 1411 942 0 0 0 0
+equiv "B" "I1"
+equiv "B" "Out1"
+equiv "B" "B2"
+node "B" 766 33109 -125 97 p 0 0 0 0 144 140 0 0 0 0 0 0 463 312 28 24 0 0
+node "carry" 598 5445 8 156 ndc 38 36 52 44 0 0 0 0 0 0 0 0 259 174 28 24 0 0
+node "S_bar" 843 16978 1 150 pc 19 18 26 22 120 120 0 0 0 0 0 0 159 110 0 0 0 0
+node "a_n125_117#" 1238 33774 -125 117 p 19 18 52 44 144 140 0 0 0 0 0 0 548 368 0 0 0 0
+node "a_n97_161#" 160 0 -97 161 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A" 942 37631 -99 179 p 19 18 26 22 144 140 0 0 0 0 0 0 590 396 31 26 0 0
+equiv "A" "I0"
+node "Gnd" 3957 68481 -131 -104 ppc 171 162 208 208 0 0 0 0 0 0 0 0 1615 1092 720 498 0 0
+node "S" 1646 29001 3 177 p 0 0 0 0 284 284 0 0 0 0 0 0 31 26 0 0 0 0
+equiv "S" "Ci"
+node "Vdd" 42075 21042 -105 -75 nw 144 144 208 176 0 0 0 0 0 0 0 0 960 644 418 288 2176 392
+node "Vdd" 55932 25499 -105 92 nw 160 160 234 198 0 0 0 0 0 0 0 0 1108 746 501 348 2960 522
+cap "A" "B" 180
+cap "a_n125_117#" "a_n98_59#" 180
+cap "Vdd" "Gnd" 810
+cap "a_n98_n108#" "a_n125_n50#" 180
+cap "Vdd" "carry" 2914
+cap "a_n123_92#" "a_n98_59#" 180
+cap "A" "a_n125_117#" 180
+cap "Vdd" "a_n125_n50#" 1781
+cap "Vdd" "sum" 752
+cap "Vdd" "Gnd" 405
+cap "a_n123_92#" "B" 180
+cap "S" "carry" 360
+cap "a_n125_n50#" "B" 360
+cap "Gnd" "B" 1215
+cap "Gnd" "A" 405
+cap "Vdd" "Vdd" 135
+cap "Vdd" "S" 2496
+cap "Vdd" "a_n98_n108#" 1064
+cap "Vdd" "a_n98_59#" 1064
+cap "Vdd" "B" 1533
+cap "Vdd" "A" 1669
+cap "S_bar" "carry" 180
+cap "Vdd" "B" 1029
+cap "S" "A" 180
+cap "a_n125_n50#" "A2" 180
+cap "Vdd" "S_bar" 688
+cap "B" "a_n125_117#" 360
+cap "sum" "a_n123_n75#" 180
+cap "a_n123_92#" "B" 180
+cap "S" "S_bar" 180
+cap "Gnd" "B" 810
+cap "S_bar" "B" 180
+cap "Gnd" "a_n125_117#" 810
+cap "a_n98_n108#" "a_n123_n75#" 180
+cap "Vdd" "A2" 1434
+cap "Vdd" "a_n123_n75#" 1064
+cap "Vdd" "B" 624
+cap "Gnd" "a_n125_n50#" 405
+cap "B" "A2" 180
+cap "B" "a_n123_n75#" 180
+cap "Vdd" "a_n125_117#" 1781
+cap "Vdd" "a_n123_92#" 1064
+device mosfet pfet -76 -128 -75 -127 2 6 "Vdd" "a_n123_n75#" 4 0 "sum" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -96 -128 -95 -127 2 3 "Gnd!" "a_n123_n75#" 4 0 "sum" 3 19,18 "a_n96_n126#" 3 27,21
+device mosfet pfet -76 -108 -75 -107 2 6 "Vdd" "a_n98_n108#" 4 0 "sum" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -96 -108 -95 -107 2 3 "Gnd!" "a_n98_n108#" 4 0 "a_n96_n126#" 3 27,21 "Gnd" 3 19,18
+device mosfet pfet -54 -70 -53 -69 2 6 "Vdd" "a_n125_n50#" 4 0 "a_n98_n108#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -74 -70 -73 -69 2 3 "Gnd!" "a_n125_n50#" 4 0 "a_n98_n108#" 3 19,18 "a_n74_n68#" 3 27,21
+device mosfet pfet -103 -70 -102 -69 2 6 "Vdd" "B" 4 0 "a_n123_n75#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -123 -70 -122 -69 2 3 "Gnd!" "B" 4 0 "a_n123_n75#" 3 19,18 "a_n123_n68#" 3 27,21
+device mosfet pfet -54 -50 -53 -49 2 6 "Vdd" "A2" 4 0 "a_n98_n108#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -74 -50 -73 -49 2 3 "Gnd!" "A2" 4 0 "a_n74_n68#" 3 27,21 "Gnd" 3 19,18
+device mosfet pfet -103 -50 -102 -49 2 6 "Vdd" "a_n125_n50#" 4 0 "a_n123_n75#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -123 -50 -122 -49 2 3 "Gnd!" "a_n125_n50#" 4 0 "a_n123_n68#" 3 27,21 "Gnd" 3 19,18
+device mosfet pfet -77 -8 -76 -7 2 6 "Vdd" "B" 4 0 "a_n125_n50#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -97 -8 -96 -7 2 3 "Gnd!" "B" 4 0 "a_n125_n50#" 3 19,18 "a_n97_n6#" 3 27,21
+device mosfet pfet -77 12 -76 13 2 6 "Vdd" "A2" 4 0 "a_n125_n50#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -97 12 -96 13 2 3 "Gnd!" "A2" 4 0 "a_n97_n6#" 3 27,21 "Gnd" 3 19,18
+device mosfet pfet -76 39 -75 40 2 6 "Vdd" "a_n123_92#" 4 0 "B" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -96 39 -95 40 2 3 "Gnd!" "a_n123_92#" 4 0 "B" 3 19,18 "a_n96_41#" 3 27,21
+device mosfet pfet -76 59 -75 60 2 6 "Vdd" "a_n98_59#" 4 0 "B" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -96 59 -95 60 2 3 "Gnd!" "a_n98_59#" 4 0 "a_n96_41#" 3 27,21 "Gnd" 3 19,18
+device mosfet pfet -54 97 -53 98 2 6 "Vdd" "a_n125_117#" 4 0 "a_n98_59#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -74 97 -73 98 2 3 "Gnd!" "a_n125_117#" 4 0 "a_n98_59#" 3 19,18 "a_n74_99#" 3 27,21
+device mosfet pfet -103 97 -102 98 2 6 "Vdd" "B" 4 0 "a_n123_92#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -123 97 -122 98 2 3 "Gnd!" "B" 4 0 "a_n123_92#" 3 19,18 "a_n123_99#" 3 27,21
+device mosfet pfet -54 117 -53 118 2 6 "Vdd" "A" 4 0 "a_n98_59#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -74 117 -73 118 2 3 "Gnd!" "A" 4 0 "a_n74_99#" 3 27,21 "Gnd" 3 19,18
+device mosfet pfet -103 117 -102 118 2 6 "Vdd" "a_n125_117#" 4 0 "a_n123_92#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -123 117 -122 118 2 3 "Gnd!" "a_n125_117#" 4 0 "a_n123_99#" 3 27,21 "Gnd" 3 19,18
+device mosfet pfet 23 140 24 141 2 6 "Vdd" "S" 4 0 "S_bar" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet 8 140 9 141 2 3 "Gnd!" "S" 4 0 "S_bar" 3 19,18 "Gnd" 3 19,18
+device mosfet pfet -77 159 -76 160 2 6 "Vdd" "B" 4 0 "a_n125_117#" 6 26,22 "Vdd" 6 26,22
+device mosfet pfet 23 161 24 162 2 6 "Vdd" "S" 4 0 "carry" 6 26,22 "B" 6 26,22
+device mosfet nfet 8 161 9 162 2 3 "Gnd!" "S_bar" 4 0 "carry" 3 19,18 "B" 3 19,18
+device mosfet nfet -97 159 -96 160 2 3 "Gnd!" "B" 4 0 "a_n125_117#" 3 19,18 "a_n97_161#" 3 27,21
+device mosfet pfet 23 177 24 178 2 6 "Vdd" "S_bar" 4 0 "carry" 6 26,22 "A" 6 26,22
+device mosfet nfet 8 177 9 178 2 3 "Gnd!" "S" 4 0 "carry" 3 19,18 "A" 3 19,18
+device mosfet pfet -77 179 -76 180 2 6 "Vdd" "A" 4 0 "a_n125_117#" 6 26,22 "Vdd" 6 26,22
+device mosfet nfet -97 179 -96 180 2 3 "Gnd!" "A" 4 0 "a_n97_161#" 3 27,21 "Gnd" 3 19,18

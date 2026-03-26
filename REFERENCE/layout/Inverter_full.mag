@@ -1,0 +1,45 @@
+magic
+tech gf180mcuA
+magscale 1 2
+timestamp 1763337601
+<< nwell >>
+rect 80 650 1120 1900
+<< active >>
+rect 220 1050 980 1380
+rect 220 220 980 550
+<< pplus >>
+rect 200 1020 1000 1410
+<< nplus >>
+rect 200 190 1000 580
+<< poly >>
+rect 560 80 640 1960
+<< contact >>
+rect 290 1160 370 1240
+rect 830 1160 910 1240
+rect 290 330 370 410
+rect 830 330 910 410
+rect 560 1160 640 1240
+rect 560 330 640 410
+<< metal1 >>
+rect 250 1120 410 1280
+rect 790 1120 950 1280
+rect 250 290 410 450
+rect 790 290 950 450
+rect 560 80 640 1960
+rect 870 370 940 1170
+rect 80 1820 1120 1900
+rect 80 100 1120 180
+<< via1 >>
+rect 280 1830 360 1890
+rect 840 1830 920 1890
+rect 280 110 360 170
+rect 840 110 920 170
+<< metal2 >>
+rect 40 1810 1160 1930
+rect 40 70 1160 190
+<< labels >>
+rlabel metal2 980 1860 980 1860 1 vdd
+rlabel metal2 980 130 980 130 1 vss
+rlabel metal1 900 780 900 780 1 out
+rlabel poly 600 760 600 760 1 in
+<< end >>

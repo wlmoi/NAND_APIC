@@ -1,0 +1,65 @@
+*=====================================================
+* 2-input CMOS logic gates library (GF180-friendly)
+* Pin convention for all gates: A B Y VDD VSS
+*=====================================================
+
+.param LCH=0.28u
+.param WN=1.00u
+.param WP=2.00u
+
+* Inverter helper
+.subckt inv A Y VDD VSS
+M_P Y A VDD VDD pmos_03v3 w={WP} l={LCH}
+M_N Y A VSS VSS nmos_03v3 w={WN} l={LCH}
+.ends inv
+
+* NAND2
+.subckt nand2 A B Y VDD VSS
+* Pull-up network: PMOS parallel
+M_P1 Y A VDD VDD pmos_03v3 w={WP} l={LCH}
+M_P2 Y B VDD VDD pmos_03v3 w={WP} l={LCH}
+* Pull-down network: NMOS series
+M_N1 Y A NINT VSS nmos_03v3 w={WN} l={LCH}
+M_N2 NINT B VSS VSS nmos_03v3 w={WN} l={LCH}
+.ends nand2
+
+* AND2 = NAND2 + INV
+.subckt and2 A B Y VDD VSS
+X_NAND A B N_NAND VDD VSS nand2
+X_INV  N_NAND Y VDD VSS inv
+.ends and2
+
+* NOR2
+.subckt nor2 A B Y VDD VSS
+* Pull-up network: PMOS series
+M_P1 Y A PINT VDD pmos_03v3 w={WP} l={LCH}
+M_P2 PINT B VDD VDD pmos_03v3 w={WP} l={LCH}
+* Pull-down network: NMOS parallel
+M_N1 Y A VSS VSS nmos_03v3 w={WN} l={LCH}
+M_N2 Y B VSS VSS nmos_03v3 w={WN} l={LCH}
+.ends nor2
+
+* OR2 = NOR2 + INV
+.subckt or2 A B Y VDD VSS
+X_NOR A B N_NOR VDD VSS nor2
+X_INV N_NOR Y VDD VSS inv
+.ends or2
+
+* XOR2 static CMOS: Y = A xor B = (A*Bbar) + (Abar*B)
+.subckt xor2 A B Y VDD VSS
+* Internal complements
+X_INV_A A A_BAR VDD VSS inv
+X_INV_B B B_BAR VDD VSS inv
+
+* Pull-up network for XOR high states (A=1,B=0) or (A=0,B=1)
+M_P1 Y A_BAR P1 VDD pmos_03v3 w={WP} l={LCH}
+M_P2 P1 B VDD VDD pmos_03v3 w={WP} l={LCH}
+M_P3 Y A P2 VDD pmos_03v3 w={WP} l={LCH}
+M_P4 P2 B_BAR VDD VDD pmos_03v3 w={WP} l={LCH}
+
+* Pull-down network for XOR low states (A=B=0) or (A=B=1)
+M_N1 Y A_BAR N1 VSS nmos_03v3 w={WN} l={LCH}
+M_N2 N1 B_BAR VSS VSS nmos_03v3 w={WN} l={LCH}
+M_N3 Y A N2 VSS nmos_03v3 w={WN} l={LCH}
+M_N4 N2 B VSS VSS nmos_03v3 w={WN} l={LCH}
+.ends xor2

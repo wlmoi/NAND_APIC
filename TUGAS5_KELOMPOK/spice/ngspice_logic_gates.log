@@ -1,0 +1,61 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: *=====================================================
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+b                                            0
+y_nand                                     1.8
+xnand.nint                         2.84872e-24
+xand.n_nand                                1.8
+xand.x_nand.nint                   2.84872e-24
+y_and                              1.87704e-09
+y_nor                                      1.8
+xnor.pint                                  1.8
+xor.n_nor                                  1.8
+xor.x_nor.pint                             1.8
+y_or                               1.87704e-09
+xxor.a_bar                                 1.8
+xxor.b_bar                                 1.8
+y_xor                              1.22846e-08
+xxor.p1                                    1.8
+xxor.p2                               0.658531
+xxor.n1                            6.14231e-09
+xxor.n2                             1.2854e-21
+vb#branch                                    0
+va#branch                                    0
+vdd_src#branch                    -2.40229e-11
+
+
+No. of Data Rows : 4026
+nand_00             =  1.800000e+00
+nand_01             =  1.800000e+00
+nand_10             =  1.800000e+00
+nand_11             =  7.508148e-09
+and_00              =  1.877037e-09
+and_01              =  1.877037e-09
+and_10              =  1.877037e-09
+and_11              =  1.800000e+00
+nor_00              =  1.800000e+00
+nor_01              =  4.265186e-09
+nor_10              =  1.877037e-09
+nor_11              =  9.385185e-10
+or_00               =  1.877037e-09
+or_01               =  1.800000e+00
+or_10               =  1.800000e+00
+or_11               =  1.800000e+00
+xor_00              =  1.228404e-08
+xor_01              =  1.800000e+00
+xor_10              =  1.800000e+00
+xor_11              =  1.228404e-08
+Note: Simulation executed from .control section 

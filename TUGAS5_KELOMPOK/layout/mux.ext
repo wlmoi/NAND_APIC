@@ -1,0 +1,28 @@
+timestamp 1636276523
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+node "Vss" 104 1833 24 -11 ndc 19 18 16 16 0 0 0 0 0 0 0 0 71 52 0 0 0 0
+node "I1" 176 987 3 -11 ndc 19 18 26 22 0 0 0 0 0 0 0 0 68 50 0 0 0 0
+node "Out" 598 4653 -6 -11 ndiff 38 36 52 44 0 0 0 0 0 0 0 0 247 168 0 0 0 0
+node "I0" 176 1410 -13 -11 ndc 19 18 26 22 0 0 0 0 0 0 0 0 68 50 0 0 0 0
+node "S_bar" 843 16978 -8 -4 p 19 18 26 22 120 120 0 0 0 0 0 0 159 110 0 0 0 0
+node "S" 1646 27664 -20 -16 p 0 0 0 0 276 280 0 0 0 0 0 0 0 0 0 0 0 0
+node "Vdd" 7832 0 -12 2 nw 16 16 26 22 0 0 0 0 0 0 0 0 68 50 0 0 784 130
+cap "Vdd" "S_bar" 688
+cap "Vdd" "S" 2496
+cap "S" "S_bar" 180
+cap "Vdd" "I1" 376
+cap "S_bar" "I1" 180
+cap "Vdd" "Out" 2914
+cap "S_bar" "Out" 180
+cap "Vdd" "I0" 235
+cap "S" "Out" 360
+device mosfet nfet 29 -11 30 -10 2 3 "Gnd!" "S" 4 0 "Vss" 3 19,18 "S_bar" 3 19,18
+device mosfet nfet 8 -11 9 -10 2 3 "Gnd!" "S_bar" 4 0 "I1" 3 19,18 "Out" 3 19,18
+device mosfet nfet -8 -11 -7 -10 2 3 "Gnd!" "S" 4 0 "I0" 3 19,18 "Out" 3 19,18
+device mosfet pfet 29 4 30 5 2 6 "Vdd" "S" 4 0 "Vdd" 6 26,22 "S_bar" 6 26,22
+device mosfet pfet 8 4 9 5 2 6 "Vdd" "S" 4 0 "I1" 6 26,22 "Out" 6 26,22
+device mosfet pfet -8 4 -7 5 2 6 "Vdd" "S_bar" 4 0 "I0" 6 26,22 "Out" 6 26,22

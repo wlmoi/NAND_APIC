@@ -1,0 +1,47 @@
+Netgen 1.5.270 compiled on Mon Aug 11 17:01:36 UTC 2025
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file inverter_layout.spice
+Reading netlist file inverter.spice
+
+Reading setup file /home/wlmoi/.volare/volare/gf180mcu/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/gf180mcuC/libs.tech/netgen/gf180mcuC_setup.tcl
+
+No property as found for device pmos_03v3
+No property ad found for device pmos_03v3
+No property ps found for device pmos_03v3
+No property pd found for device pmos_03v3
+No property as found for device pmos_03v3
+No property ad found for device pmos_03v3
+No property ps found for device pmos_03v3
+No property pd found for device pmos_03v3
+No property as found for device nmos_03v3
+No property ad found for device nmos_03v3
+No property ps found for device nmos_03v3
+No property pd found for device nmos_03v3
+No property as found for device nmos_03v3
+No property ad found for device nmos_03v3
+No property ps found for device nmos_03v3
+No property pd found for device nmos_03v3
+Comparison output logged to file comp.out
+Logging to file "comp.out" enabled
+
+Contents of circuit 1:  Circuit: 'inverter'
+Circuit inverter contains 2 device instances.
+  Class: pmos_03v3             instances:   1
+  Class: nmos_03v3             instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'inverter'
+Circuit inverter contains 2 device instances.
+  Class: pmos_03v3             instances:   1
+  Class: nmos_03v3             instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "comp.out" disabled
+LVS Done.

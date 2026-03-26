@@ -1,0 +1,12 @@
+*=====================================================
+* Placeholder exported netlist from Xschem
+* Replace this file with real netlist export from your schematic.
+* Required subckt names for LVS:
+*   nand2 and2 nor2 or2 xor2
+* Pin order should be: A B Y VDD VSS
+*=====================================================
+
+.include "spice/gates_stdcell_lib.spice"
+
+* Current placeholder simply reuses transistor-level definitions.
+* For final submission, this file should come from Xschem export.

@@ -1,0 +1,20 @@
+timestamp 1636054674
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+node "a_n5_n18#" 225 564 -5 -18 ndiff 58 44 16 16 0 0 0 0 0 0 0 0 44 34 0 0 0 0
+node "vss" 104 564 -12 -26 ppc 19 18 16 16 0 0 0 0 0 0 0 0 44 34 0 0 0 0
+node "out" 472 4512 -5 2 pdiff 19 18 52 44 0 0 0 0 0 0 0 0 168 116 0 0 0 0
+node "b" 357 6594 10 -11 pc 0 0 0 0 72 70 0 0 0 0 0 0 16 16 0 0 0 0
+node "a" 357 6594 -10 -11 pc 0 0 0 0 72 70 0 0 0 0 0 0 16 16 0 0 0 0
+node "vdd" 5300 0 -12 0 nw 32 32 52 44 0 0 0 0 0 0 0 0 148 102 0 0 544 98
+cap "vdd" "a" 312
+cap "vdd" "out" 752
+cap "vdd" "b" 312
+cap "b" "out" 180
+device mosfet nfet 13 -18 14 -17 2 3 "Gnd!" "b" 4 0 "a_n5_n18#" 3 29,22 "out" 3 19,18
+device mosfet nfet -7 -18 -6 -17 2 3 "Gnd!" "a" 4 0 "vss" 3 19,18 "a_n5_n18#" 3 29,22
+device mosfet pfet 13 2 14 3 2 6 "vdd" "b" 4 0 "vdd" 6 26,22 "out" 6 26,22
+device mosfet pfet -7 2 -6 3 2 6 "vdd" "a" 4 0 "vdd" 6 26,22 "out" 6 26,22

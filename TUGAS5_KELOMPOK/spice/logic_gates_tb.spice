@@ -1,0 +1,79 @@
+*=====================================================
+* Functional testbench for NAND2/AND2/NOR2/OR2/XOR2
+*=====================================================
+
+.option savecurrents
+.temp 27
+
+.param VDD=1.8
+
+* Supply
+VDD_SRC vdd 0 {VDD}
+
+* Input stimulus to sweep 00 -> 01 -> 10 -> 11
+*  0-10ns : A=0 B=0
+* 10-20ns : A=0 B=1
+* 20-30ns : A=1 B=0
+* 30-40ns : A=1 B=1
+VA A 0 PWL(0 0 20n 0 20.02n {VDD} 40n {VDD})
+VB B 0 PWL(0 0 10n 0 10.02n {VDD} 20n {VDD} 20.02n 0 30n 0 30.02n {VDD} 40n {VDD})
+
+* Demo models so simulation can run without full PDK model include
+.model nmos_03v3 nmos level=1 vto=0.45 kp=200u lambda=0.04 gamma=0.4 phi=0.7
+.model pmos_03v3 pmos level=1 vto=-0.45 kp=90u  lambda=0.05 gamma=0.4 phi=0.7
+
+.include "spice/gates_stdcell_lib.spice"
+
+* DUTs
+XNAND A B Y_NAND vdd 0 nand2
+XAND  A B Y_AND  vdd 0 and2
+XNOR  A B Y_NOR  vdd 0 nor2
+XOR   A B Y_OR   vdd 0 or2
+XXOR  A B Y_XOR  vdd 0 xor2
+
+* Light capacitive loads
+CL_NAND Y_NAND 0 10f
+CL_AND  Y_AND  0 10f
+CL_NOR  Y_NOR  0 10f
+CL_OR   Y_OR   0 10f
+CL_XOR  Y_XOR  0 10f
+
+.tran 10p 40n
+
+.control
+run
+
+* Sample points near center of each input combination window
+* t= 5ns   -> A=0 B=0
+* t=15ns   -> A=0 B=1
+* t=25ns   -> A=1 B=0
+* t=35ns   -> A=1 B=1
+meas tran NAND_00 find v(Y_NAND) at=5n
+meas tran NAND_01 find v(Y_NAND) at=15n
+meas tran NAND_10 find v(Y_NAND) at=25n
+meas tran NAND_11 find v(Y_NAND) at=35n
+
+meas tran AND_00 find v(Y_AND) at=5n
+meas tran AND_01 find v(Y_AND) at=15n
+meas tran AND_10 find v(Y_AND) at=25n
+meas tran AND_11 find v(Y_AND) at=35n
+
+meas tran NOR_00 find v(Y_NOR) at=5n
+meas tran NOR_01 find v(Y_NOR) at=15n
+meas tran NOR_10 find v(Y_NOR) at=25n
+meas tran NOR_11 find v(Y_NOR) at=35n
+
+meas tran OR_00 find v(Y_OR) at=5n
+meas tran OR_01 find v(Y_OR) at=15n
+meas tran OR_10 find v(Y_OR) at=25n
+meas tran OR_11 find v(Y_OR) at=35n
+
+meas tran XOR_00 find v(Y_XOR) at=5n
+meas tran XOR_01 find v(Y_XOR) at=15n
+meas tran XOR_10 find v(Y_XOR) at=25n
+meas tran XOR_11 find v(Y_XOR) at=35n
+
+wrdata spice/logic_gates_waveforms.csv time v(A) v(B) v(Y_NAND) v(Y_AND) v(Y_NOR) v(Y_OR) v(Y_XOR)
+.endc
+
+.end

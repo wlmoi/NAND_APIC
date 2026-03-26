@@ -1,0 +1,50 @@
+timestamp 1636291613
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+node "a_69_n18#" 160 0 69 -18 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_127_9#" 160 0 127 9 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_7_8#" 160 0 7 8 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "Out" 472 4512 127 29 pdiff 19 18 52 44 0 0 0 0 0 0 0 0 168 116 0 0 0 0
+node "a_69_31#" 160 0 69 31 ndiff 54 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_69_2#" 830 20271 69 2 pdiff 19 18 52 44 72 70 0 0 0 0 0 0 385 260 0 0 0 0
+node "Gnd" 1712 27659 0 8 ndc 76 72 96 96 0 0 0 0 0 0 0 0 683 464 256 180 0 0
+node "B" 766 32505 22 15 pc 0 0 0 0 144 140 0 0 0 0 0 0 455 308 0 0 0 0
+node "a_69_51#" 829 17028 69 51 pdiff 19 18 52 44 72 70 0 0 0 0 0 0 310 210 0 0 0 0
+node "a_7_28#" 1238 33774 7 28 pdiff 19 18 52 44 144 140 0 0 0 0 0 0 548 368 0 0 0 0
+node "A" 765 27006 2 22 pc 0 0 0 0 144 140 0 0 0 0 0 0 326 222 0 0 0 0
+node "Vdd" 42075 18192 0 26 nw 144 144 208 176 0 0 0 0 0 0 0 0 960 644 256 180 2176 392
+cap "Vdd" "A" 1434
+cap "a_69_2#" "a_69_51#" 180
+cap "Vdd" "B" 624
+cap "a_69_51#" "a_7_28#" 180
+cap "a_69_2#" "Out" 180
+cap "Gnd" "a_7_28#" 405
+cap "a_69_2#" "B" 180
+cap "B" "Gnd" 810
+cap "Vdd" "a_69_2#" 1064
+cap "Vdd" "a_69_51#" 1064
+cap "A" "a_7_28#" 180
+cap "Vdd" "Gnd" 405
+cap "B" "a_7_28#" 360
+cap "B" "A" 180
+cap "Vdd" "a_7_28#" 1781
+cap "Vdd" "Out" 752
+device mosfet nfet 87 -18 88 -17 2 3 "Gnd!" "B" 4 0 "a_69_n18#" 3 27,21 "a_69_2#" 3 19,18
+device mosfet nfet 67 -18 68 -17 2 3 "Gnd!" "a_7_28#" 4 0 "Gnd" 3 19,18 "a_69_n18#" 3 27,21
+device mosfet pfet 87 2 88 3 2 6 "Vdd" "B" 4 0 "Vdd" 6 26,22 "a_69_2#" 6 26,22
+device mosfet pfet 67 2 68 3 2 6 "Vdd" "a_7_28#" 4 0 "Vdd" 6 26,22 "a_69_2#" 6 26,22
+device mosfet nfet 145 9 146 10 2 3 "Gnd!" "a_69_2#" 4 0 "a_127_9#" 3 27,21 "Out" 3 19,18
+device mosfet nfet 125 9 126 10 2 3 "Gnd!" "a_69_51#" 4 0 "Gnd" 3 19,18 "a_127_9#" 3 27,21
+device mosfet nfet 25 8 26 9 2 3 "Gnd!" "B" 4 0 "a_7_8#" 3 27,21 "a_7_28#" 3 19,18
+device mosfet nfet 5 8 6 9 2 3 "Gnd!" "A" 4 0 "Gnd" 3 19,18 "a_7_8#" 3 27,21
+device mosfet pfet 145 29 146 30 2 6 "Vdd" "a_69_2#" 4 0 "Vdd" 6 26,22 "Out" 6 26,22
+device mosfet pfet 125 29 126 30 2 6 "Vdd" "a_69_51#" 4 0 "Vdd" 6 26,22 "Out" 6 26,22
+device mosfet nfet 87 31 88 32 2 3 "Gnd!" "a_7_28#" 4 0 "a_69_31#" 3 27,21 "a_69_51#" 3 19,18
+device mosfet nfet 67 31 68 32 2 3 "Gnd!" "A" 4 0 "Gnd" 3 19,18 "a_69_31#" 3 27,21
+device mosfet pfet 25 28 26 29 2 6 "Vdd" "B" 4 0 "Vdd" 6 26,22 "a_7_28#" 6 26,22
+device mosfet pfet 5 28 6 29 2 6 "Vdd" "A" 4 0 "Vdd" 6 26,22 "a_7_28#" 6 26,22
+device mosfet pfet 87 51 88 52 2 6 "Vdd" "a_7_28#" 4 0 "Vdd" 6 26,22 "a_69_51#" 6 26,22
+device mosfet pfet 67 51 68 52 2 6 "Vdd" "A" 4 0 "Vdd" 6 26,22 "a_69_51#" 6 26,22

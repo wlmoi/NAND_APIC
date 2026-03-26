@@ -1,0 +1,24 @@
+timestamp 1636301361
+version 8.3
+tech scmos
+style lambda=1.0(scna20_orb)
+scale 1000 1 100
+resistclasses 26670 59550 23860 19690 27260 2000000 49 26 2505830
+node "Gnd" 342 6392 -12 -25 ndc 62 56 16 16 0 0 0 0 0 0 0 0 200 136 0 0 0 0
+node "C_out" 137 2538 31 -25 ndiff 24 20 34 24 0 0 0 0 0 0 0 0 92 66 0 0 0 0
+node "a_n5_n2#" 139 0 -5 -2 pdiff 0 0 84 40 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n5_n25#" 667 13318 -5 -25 ndiff 38 36 28 22 74 74 0 0 0 0 0 0 214 146 0 0 0 0
+node "a_6_n9#" 393 7386 6 -9 pc 0 0 0 0 78 76 0 0 0 0 0 0 16 16 0 0 0 0
+node "a_n10_n17#" 393 7386 -10 -17 pc 0 0 0 0 78 76 0 0 0 0 0 0 16 16 0 0 0 0
+node "Vdd" 8739 0 -12 -3 nw 32 32 60 46 0 0 0 0 0 0 0 0 187 128 0 0 735 128
+cap "Vdd" "a_n5_n25#" 422
+cap "Vdd" "a_n10_n17#" 234
+cap "a_6_n9#" "a_n5_n25#" 180
+cap "Vdd" "a_6_n9#" 234
+cap "Vdd" "C_out" 188
+device mosfet nfet 29 -25 30 -24 2 4 "Gnd!" "a_n5_n25#" 4 0 "Gnd" 4 24,20 "C_out" 4 24,20
+device mosfet nfet 9 -25 10 -24 2 3 "Gnd!" "a_6_n9#" 4 0 "Gnd" 3 19,18 "a_n5_n25#" 3 19,18
+device mosfet nfet -7 -25 -6 -24 2 3 "Gnd!" "a_n10_n17#" 4 0 "Gnd" 3 19,18 "a_n5_n25#" 3 19,18
+device mosfet pfet 29 -2 30 -1 2 6 "Vdd" "a_n5_n25#" 4 0 "Vdd" 6 34,24 "C_out" 6 34,24
+device mosfet pfet 9 -2 10 -1 2 6 "Vdd" "a_6_n9#" 4 0 "a_n5_n2#" 6 42,20 "a_n5_n25#" 6 28,22
+device mosfet pfet -7 -2 -6 -1 2 6 "Vdd" "a_n10_n17#" 4 0 "Vdd" 6 26,22 "a_n5_n2#" 6 42,20

@@ -1,0 +1,19 @@
+* NGSPICE file created from mux.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt mux
+M1000 Out S_bar I1 Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+M1001 Out S_bar I0 Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1002 Out S I0 Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+M1003 S_bar S Vss Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+M1004 S_bar S Vdd Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1005 Out S I1 Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+.ends
+

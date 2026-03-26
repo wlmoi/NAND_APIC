@@ -1,0 +1,15 @@
+* NGSPICE file created from nand.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt nand
+M1000 out b vdd vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1001 out a vdd vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1002 out b a_n5_n18# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=29p ps=22u
+M1003 a_n5_n18# a vss Gnd nfet w=3u l=2u
++  ad=29p pd=22u as=19p ps=18u
+.ends
+

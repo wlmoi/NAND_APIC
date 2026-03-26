@@ -1,0 +1,19 @@
+* NGSPICE file created from or.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt or
+M1000 C_out a_n5_n25# Vdd Vdd pfet w=6u l=2u
++  ad=34p pd=24u as=34p ps=24u
+M1001 a_n5_n25# a_6_n9# a_n5_n2# Vdd pfet w=6u l=2u
++  ad=28p pd=22u as=42p ps=20u
+M1002 a_n5_n2# a_n10_n17# Vdd Vdd pfet w=6u l=2u
++  ad=42p pd=20u as=26p ps=22u
+M1003 a_n5_n25# a_n10_n17# Gnd Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+M1004 a_n5_n25# a_6_n9# Gnd Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+M1005 C_out a_n5_n25# Gnd Gnd nfet w=4u l=2u
++  ad=24p pd=20u as=24p ps=20u
+.ends
+

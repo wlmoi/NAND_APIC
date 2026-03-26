@@ -1,0 +1,83 @@
+* NGSPICE file created from compressor.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt compressor
+M1000 a_n74_99# a_n125_117# a_n98_59# Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+M1001 Gnd A a_n97_161# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1002 B S_bar carry Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+M1003 Gnd A2 a_n97_n6# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1004 Vdd B a_n123_n75# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1005 Vdd a_n125_n50# a_n98_n108# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1006 Vdd a_n98_n108# sum Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1007 A S_bar carry Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1008 Gnd a_n125_117# a_n123_99# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1009 Gnd a_n125_n50# a_n123_n68# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1010 Vdd B a_n125_117# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1011 Gnd A a_n74_99# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1012 Gnd A2 a_n74_n68# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1013 Gnd a_n98_59# a_n96_41# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1014 Gnd S S_bar Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+M1015 Vdd B a_n123_92# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1016 B S carry Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1017 Gnd a_n98_n108# a_n96_n126# Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=27p ps=21u
+M1018 Vdd a_n123_n75# sum Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1019 Vdd a_n123_92# B Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1020 a_n123_n68# B a_n123_n75# Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+M1021 a_n74_n68# a_n125_n50# a_n98_n108# Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+M1022 Vdd A a_n125_117# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1023 Vdd B a_n125_n50# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1024 a_n97_161# B a_n125_117# Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+M1025 Vdd S S_bar Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1026 a_n123_99# B a_n123_92# Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+M1027 Vdd a_n125_117# a_n123_92# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1028 Vdd a_n125_117# a_n98_59# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1029 Vdd A2 a_n125_n50# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1030 Vdd a_n125_n50# a_n123_n75# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1031 Vdd A a_n98_59# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1032 Vdd A2 a_n98_n108# Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1033 A S carry Gnd nfet w=3u l=2u
++  ad=19p pd=18u as=19p ps=18u
+M1034 a_n96_41# a_n123_92# B Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+M1035 a_n96_n126# a_n123_n75# sum Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+M1036 Vdd a_n98_59# B Vdd pfet w=6u l=2u
++  ad=26p pd=22u as=26p ps=22u
+M1037 a_n97_n6# B a_n125_n50# Gnd nfet w=3u l=2u
++  ad=27p pd=21u as=19p ps=18u
+.ends
+
